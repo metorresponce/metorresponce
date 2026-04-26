@@ -20,32 +20,22 @@ For current work, writing, and public profile:
 ## Featured Projects
 
 ### Infrastructure as Code
-- **[Terraform Local Demo](https://github.com/metorresponce/terraform-local-demo/blob/main/README.md)** - Reproducible infra without cloud providers (`local` + `random`). CI with `fmt` and `validate`.  
+- **[Terraform Local Demo](https://github.com/metorresponce/terraform-local-demo/blob/main/README.md)** - Reproducible infrastructure without cloud providers (`local` + `random`), with CI validation using `fmt` and `validate`.  
   [![terraform-ci](https://github.com/metorresponce/terraform-local-demo/actions/workflows/terraform-ci.yml/badge.svg?branch=main&style=flat-square)](https://github.com/metorresponce/terraform-local-demo/actions/workflows/terraform-ci.yml)
 
-- **[AWS Serverless Local Demo](https://github.com/metorresponce/aws-serverless-local-demo/blob/main/README.md)** - Serverless “without the cloud”: S3 + SQS + DynamoDB on LocalStack, with integration tests and CI in GitHub Actions.  
+- **[AWS Serverless Local Demo](https://github.com/metorresponce/aws-serverless-local-demo/blob/main/README.md)** - LocalStack-based serverless lab with S3, SQS, and DynamoDB, designed for reproducible integration testing and low-cost validation workflows.  
   [![ci](https://github.com/metorresponce/aws-serverless-local-demo/actions/workflows/ci.yml/badge.svg?branch=main&style=flat-square)](https://github.com/metorresponce/aws-serverless-local-demo/actions/workflows/ci.yml)
 
-### Kubernetes & Delivery
-- **[Helm Chart Skeleton](https://github.com/metorresponce/helm-chart-skeleton/blob/main/README.md)** - Chart skeleton for K8s deployments with CI (lint + template) and automated releases.  
-  [![chart-ci](https://github.com/metorresponce/helm-chart-skeleton/actions/workflows/chart-ci.yml/badge.svg?branch=main&style=flat-square)](https://github.com/metorresponce/helm-chart-skeleton/actions/workflows/chart-ci.yml)
-
-- **[Kubernetes Admin Ops Kit](https://github.com/metorresponce/k8s-admin-ops-kit/blob/main/README.md)** - Runbooks-as-code for K8s admins: Ansible playbooks (cordon/drain, ordered restarts, rollback), Helm chart (api/worker/nlp with probes, PDB, NetworkPolicy), and CI with KinD.  
+### Kubernetes & Operational Control
+- **[Kubernetes Admin Ops Kit](https://github.com/metorresponce/k8s-admin-ops-kit/blob/main/README.md)** - Runbooks-as-code for Kubernetes administration, including Ansible playbooks for cordon/drain, ordered restarts, rollback, and CI validation with KinD. Includes operational controls such as probes, PDB, and NetworkPolicy.  
   [![ci](https://github.com/metorresponce/k8s-admin-ops-kit/actions/workflows/ci.yml/badge.svg?branch=main&style=flat-square)](https://github.com/metorresponce/k8s-admin-ops-kit/actions/workflows/ci.yml)
 
 ### Observability
-- **[FastAPI Observability Demo](https://github.com/metorresponce/fastapi-observability-demo/blob/main/README.md)** - FastAPI service with `/metrics`, tests, and CI (pytest + Docker build).  
+- **[FastAPI Observability Demo](https://github.com/metorresponce/fastapi-observability-demo/blob/main/README.md)** - FastAPI service exposing `/metrics`, with tests and CI, designed to explore instrumentation, monitoring, and reliability-oriented validation.  
   [![ci](https://github.com/metorresponce/fastapi-observability-demo/actions/workflows/ci.yml/badge.svg?branch=main&style=flat-square)](https://github.com/metorresponce/fastapi-observability-demo/actions/workflows/ci.yml)
 
-- **[GitHub Observability Demo](https://github.com/metorresponce/github-observability-demo/blob/main/README.md)** - Prometheus + Grafana stack + exporter for GitHub metrics.  
+- **[GitHub Observability Demo](https://github.com/metorresponce/github-observability-demo/blob/main/README.md)** - Prometheus + Grafana observability stack with exporter-based GitHub metrics collection for dashboards, validation, and monitoring experiments.  
   [![compose-validate](https://github.com/metorresponce/github-observability-demo/actions/workflows/compose-validate.yml/badge.svg?branch=main&style=flat-square)](https://github.com/metorresponce/github-observability-demo/actions/workflows/compose-validate.yml)
-
-### AI / ML Technical Experiments
-- **[ML Mini Pipeline](https://github.com/metorresponce/ml-mini-pipeline/blob/main/README.md)** - Mini ML pipeline (scikit-learn) that generates synthetic data, trains, and publishes artifacts (`model.pkl`, `metrics.json`) with CI.  
-  [![ci](https://github.com/metorresponce/ml-mini-pipeline/actions/workflows/ci.yml/badge.svg?branch=main&style=flat-square)](https://github.com/metorresponce/ml-mini-pipeline/actions/workflows/ci.yml)
-
-- **[MLflow Mini Experiments](https://github.com/metorresponce/mlflow-mini-experiments/blob/main/README.md)** - Experiment tracking with MLflow: parameters, metrics, and models; reproducible CI; optional local UI with Docker Compose.  
-  [![ci](https://github.com/metorresponce/mlflow-mini-experiments/actions/workflows/ci.yml/badge.svg?branch=main&style=flat-square)](https://github.com/metorresponce/mlflow-mini-experiments/actions/workflows/ci.yml)
 
 > All repositories are designed to be reproducible, easy to review, and independent from corporate environments, so they can be tested locally or through GitHub Actions.
 
