@@ -19,6 +19,16 @@ Riesgo Tecnológico:
 - Secure Technology Use · AI Risk · Operational Reliability
 - Cloud Infrastructure Review · Observability · Production-Oriented Controls
 
+## Knowledge Sharing & Public Communication
+
+I also develop Spanish-language public-facing content on technology risk, digital exposure, online fraud, safe use of artificial intelligence, and applied cybersecurity.
+
+This work is connected to Riskentis and Riesgo Tecnológico, with the goal of translating technical, legal, and operational issues into clear guidance for individuals, professionals, and small organizations.
+
+YouTube channel:
+[Mariano Torres Ponce | Derecho y Ciberseguridad](https://www.youtube.com/@metorresponce)
+
+
 ## Highlights
 
 - Technical labs and practical projects focused on applied cybersecurity, operational reliability, traceability, and risk reduction.
