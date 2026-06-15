@@ -19,6 +19,15 @@ Riesgo Tecnológico:
 - Uso Seguro de Tecnología · Riesgo de IA · Confiabilidad Operativa
 - Revisión de Infraestructura Cloud · Observabilidad · Controles Orientados a Producción
 
+## Divulgación y comunicación pública
+
+También desarrollo contenido de comunicación pública sobre riesgo tecnológico, exposición digital, fraude online, uso seguro de inteligencia artificial y ciberseguridad aplicada.
+
+Este trabajo está vinculado a Riskentis y Riesgo Tecnológico, con el objetivo de traducir cuestiones técnicas, legales y operativas en orientación clara para personas, profesionales y pequeñas organizaciones.
+
+Canal de YouTube:
+[Mariano Torres Ponce | Derecho y Ciberseguridad](https://www.youtube.com/@metorresponce)
+
 ## Aspectos destacados
 
 - Laboratorios técnicos y proyectos prácticos orientados a ciberseguridad aplicada, confiabilidad operativa, trazabilidad y reducción del riesgo.
