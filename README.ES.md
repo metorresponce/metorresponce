@@ -15,6 +15,10 @@ Combino la práctica técnica en infraestructura cloud, operación de entornos p
 
 Demostraciones técnicas reproducibles e independientes, pensadas para su revisión local y validación mediante GitHub Actions. Ilustran cómo la infraestructura, la automatización, el monitoreo y los controles operativos contribuyen al análisis del riesgo y a la preparación ante incidentes.
 
+### Ciberseguridad aplicada y riesgo tecnológico
+
+- **[Digital Exposure Audit](https://github.com/metorresponce/digital-exposure-audit)** — Comprobaciones no intrusivas sobre un hostname público autorizado: DNS, redirecciones HTTP, verificación TLS y observaciones contextualizadas de cabeceras de seguridad. Genera registros de evidencia en JSON y Markdown con manifiesto de integridad SHA-256. [Workflow de pruebas](https://github.com/metorresponce/digital-exposure-audit/actions/workflows/ci.yml)
+
 ### Infraestructura como código
 
 - **[Terraform Local Demo](https://github.com/metorresponce/terraform-local-demo/blob/main/README.md)** — Infraestructura reproducible sin proveedores cloud (`local` + `random`); validación con `fmt` y `validate`. [Workflow de CI](https://github.com/metorresponce/terraform-local-demo/actions/workflows/terraform-ci.yml)
